@@ -13,23 +13,23 @@
 
 </div>
 
-## ✨ Features
+##  Features
 
-- 📖 Library book and copy management
-- 👥 Member and administrator accounts
-- 🔄 Loan, renewal, and reservation workflows
-- 💸 Fine tracking and automated fine calculations
-- 📷 QR-code scanning for library attendance
-- 📊 Administrative dashboards and reports
+-  Library book and copy management
+-  Member and administrator accounts
+-  Loan, renewal, and reservation workflows
+-  Fine tracking and automated fine calculations
+-  QR-code scanning for library attendance
+-  Administrative dashboards and reports
 
-## 🧰 Built with
+##  Built with
 
 - **Java 21** and **JavaFX** for the desktop application
 - **Maven** for dependency and build management
 - **MySQL** for persistent data
 - **ZXing**, **BoofCV**, and webcam-capture libraries for QR scanning and camera support
 
-## 🚀 Getting started
+##  Getting started
 
 ### Prerequisites
 
@@ -60,7 +60,7 @@ From the repository root, start the JavaFX application with Maven:
 mvn javafx:run
 ```
 
-## 📁 Project structure
+##  Project structure
 
 ```text
 src/main/java/       Java application source
@@ -68,6 +68,6 @@ src/main/resources/  Application resources
 pom.xml              Maven build and dependency configuration
 ```
 
-## 🎓 Project
+##  Project
 
 Created as a TESDA programming project using Java. Contributions and suggestions are welcome.
